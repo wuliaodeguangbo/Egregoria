@@ -6,6 +6,8 @@
 [![Build status](https://github.com/Uriopass/Egregoria/workflows/rust-build/badge.svg)](#)
 [![Discord](https://img.shields.io/discord/709730057949544488?label=discord)](https://discord.gg/CAaZhUJ)
 
+### 以下翻译于原作者
+
 # Egregoria
 
 Egregoria 是一款独立城市建造游戏，主要灵感来自《城市：天际线》。  
