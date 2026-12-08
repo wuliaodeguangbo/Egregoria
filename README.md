@@ -43,3 +43,4 @@ sudo apt-get install libasound2-dev libudev-dev pkg-config libx11-dev
  
 欢迎提交 issue 和 PR。
 如果你想参与开发，可以先看项目里的  CONTRIBUTING.md 。
+ 
